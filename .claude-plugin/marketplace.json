@@ -4,7 +4,7 @@
     "name": "AlexandruCL"
   },
   "metadata": {
-    "description": "Design and browser skills for coding agents: Impeccable, Emil Kowalski's UI skills, taste-skill, Vercel's web-design-guidelines, and Playwright MCP."
+    "description": "Design and browser skills for coding agents: Impeccable, Emil Kowalski's UI skills, taste-skill, Hallmark, Hairline, Vercel's web-design-guidelines, and Playwright MCP."
   },
   "plugins": [
     {
@@ -41,6 +41,25 @@
       "name": "web-design-guidelines",
       "description": "Vercel's Web Interface Guidelines review: audits UI code for accessibility, UX and design best practices.",
       "source": "./plugins/web-design-guidelines",
+      "category": "design"
+    },
+    {
+      "name": "hallmark",
+      "description": "Nutlope's anti-AI-slop design skill: themed landing pages and redesigns that don't look generated.",
+      "source": {
+        "source": "github",
+        "repo": "nutlope/hallmark"
+      },
+      "category": "design"
+    },
+    {
+      "name": "hairline",
+      "description": "Isometric line figures that react to the pointer: create new figures or adopt existing SVGs.",
+      "source": {
+        "source": "github",
+        "repo": "lucasmarkes/hairline"
+      },
+      "strict": false,
       "category": "design"
     }
   ]
