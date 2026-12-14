@@ -4,7 +4,7 @@
     "name": "AlexandruCL"
   },
   "metadata": {
-    "description": "Design and browser skills for coding agents: Impeccable, Emil Kowalski's UI skills, taste-skill, Hallmark, Hairline, Vercel's web-design-guidelines, and Playwright MCP."
+    "description": "Design and browser skills for coding agents: Impeccable, Emil Kowalski's UI skills, taste-skill, Hallmark, Hairline, Vercel's web-design-guidelines, Playwright MCP, and Cloudflare's security-audit."
   },
   "plugins": [
     {
@@ -61,6 +61,16 @@
       },
       "strict": false,
       "category": "design"
+    },
+    {
+      "name": "security-audit",
+      "description": "Cloudflare's security audit skill: whole-codebase audits, branch diff reviews and threat models, with independent verification of each finding.",
+      "source": {
+        "source": "github",
+        "repo": "cloudflare/security-audit-skill"
+      },
+      "strict": false,
+      "category": "security"
     }
   ]
 }
