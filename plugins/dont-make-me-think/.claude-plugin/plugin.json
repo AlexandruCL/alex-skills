@@ -1,0 +1,13 @@
+{
+  "name": "dont-make-me-think",
+  "description": "Usability review based on Steve Krug's Don't Make Me Think: audits screenshots, URLs or code and writes a scannable report.",
+  "version": "1.0.0",
+  "author": {
+    "name": "luongnv89",
+    "url": "https://github.com/luongnv89"
+  },
+  "homepage": "https://github.com/luongnv89/skills",
+  "repository": "https://github.com/luongnv89/skills",
+  "license": "MIT",
+  "skills": "./skills"
+}

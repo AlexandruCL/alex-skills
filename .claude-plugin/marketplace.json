@@ -4,7 +4,7 @@
     "name": "AlexandruCL"
   },
   "metadata": {
-    "description": "Design and browser skills for coding agents: Impeccable, Emil Kowalski's UI skills, taste-skill, Hallmark, Hairline, Vercel's web-design-guidelines, Playwright MCP, and Cloudflare's security-audit."
+    "description": "Design and browser skills for coding agents: Impeccable, Emil Kowalski's UI skills, taste-skill, Hallmark, Hairline, Refactoring UI, Apple HIG, Wondel.ai's design-book skills, Don't Make Me Think, Vercel's web-design-guidelines, Playwright MCP, and Cloudflare's security-audit."
   },
   "plugins": [
     {
@@ -71,6 +71,47 @@
       },
       "strict": false,
       "category": "security"
+    },
+    {
+      "name": "refactoring-ui",
+      "description": "Refactoring UI rules (Wathan & Schoger): spacing, type, color and shadow scales, visual hierarchy and depth.",
+      "source": {
+        "source": "github",
+        "repo": "s0xDk/refactoring-ui-skill"
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "category": "design"
+    },
+    {
+      "name": "apple-hig",
+      "description": "Apple Human Interface Guidelines reference for every Apple platform, with a guided /duo workflow and an opt-in enforce mode.",
+      "source": {
+        "source": "github",
+        "repo": "justinwetch/HIGAgentSkills"
+      },
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "commands": [
+        "./commands/duo.md"
+      ],
+      "category": "design"
+    },
+    {
+      "name": "wondelai-design",
+      "description": "Wondel.ai design skills: web typography, The Design of Everyday Things, microinteractions, top-design, Lean UX and a Steve Jobs design review.",
+      "source": "./plugins/wondelai-design",
+      "category": "design"
+    },
+    {
+      "name": "dont-make-me-think",
+      "description": "Steve Krug's usability principles: reviews screenshots, URLs or code and writes a scannable report.",
+      "source": "./plugins/dont-make-me-think",
+      "category": "design"
     }
   ]
 }
