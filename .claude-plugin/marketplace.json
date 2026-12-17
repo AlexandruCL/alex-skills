@@ -112,6 +112,12 @@
       "description": "Steve Krug's usability principles: reviews screenshots, URLs or code and writes a scannable report.",
       "source": "./plugins/dont-make-me-think",
       "category": "design"
+    },
+    {
+      "name": "web-design-agents",
+      "description": "Two agents that use every design skill here: web-design designs an app for a platform you name (Claude artifact plus DESIGN.md); web-design-code builds that exact design in the framework you pick.",
+      "source": "./plugins/web-design-agents",
+      "category": "design"
     }
   ]
 }
