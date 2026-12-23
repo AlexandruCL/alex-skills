@@ -4,7 +4,7 @@
     "name": "AlexandruCL"
   },
   "metadata": {
-    "description": "Design and browser skills for coding agents: Impeccable, Emil Kowalski's UI skills, taste-skill, Hallmark, Hairline, Refactoring UI, Apple HIG, Wondel.ai's design-book skills, Don't Make Me Think, Vercel's web-design-guidelines, Playwright MCP, and Cloudflare's security-audit."
+    "description": "Design and browser skills for coding agents: Impeccable, Emil Kowalski's UI skills, taste-skill, Hallmark, Hairline, Refactoring UI, Apple HIG, Wondel.ai's design-book skills, Don't Make Me Think, antialgorithm, Scrolltide AI Studio, Vercel's web-design-guidelines, Playwright MCP, and Cloudflare's security-audit."
   },
   "plugins": [
     {
@@ -111,6 +111,24 @@
       "name": "dont-make-me-think",
       "description": "Steve Krug's usability principles: reviews screenshots, URLs or code and writes a scannable report.",
       "source": "./plugins/dont-make-me-think",
+      "category": "design"
+    },
+    {
+      "name": "antialgorithm",
+      "description": "Steers the agent away from its first, most average pick in open creative choices: names, copy, ideas, posters, UI.",
+      "source": {
+        "source": "github",
+        "repo": "mankidev/antialgorithm"
+      },
+      "category": "design"
+    },
+    {
+      "name": "ai-studio",
+      "description": "Scrolltide AI Studio: scroll-driven websites built from the source of real builds, checked with screenshots down the whole scroll.",
+      "source": {
+        "source": "github",
+        "repo": "scrolltide/ai-studio-skill"
+      },
       "category": "design"
     },
     {

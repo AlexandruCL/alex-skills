@@ -32,7 +32,8 @@ Recommend one framework, with a reason drawn from the platform and the design, p
 | Platform in DESIGN.md | Recommended | Alternatives |
 |---|---|---|
 | Web app, dashboard, tool (behind a sign-in) | React + Vite + TypeScript | Next.js (when SSR, SEO or server routes are needed), SvelteKit |
-| Marketing or company website, mostly static | Astro | Next.js, plain HTML/CSS (when taste-skill or Hallmark led and the page is static) |
+| Website, scroll-driven (`ai-studio` led, the default for websites) | React + Vite + TypeScript, the stack of its library builds | Next.js (scroll components as client components), plain HTML/CSS/JS from its patterns |
+| Website without scroll scenes, mostly static | Astro | Next.js, plain HTML/CSS (when taste-skill or Hallmark led and the page is static) |
 | Mobile-first web app, PWA | Next.js | React + Vite with a PWA plugin, SvelteKit |
 | Cross-platform mobile | Expo (React Native) | Flutter |
 | Native Apple platforms | SwiftUI | UIKit or AppKit, only where SwiftUI cannot do it |
@@ -46,8 +47,10 @@ Build in this order: tokens, then components with every state, then screens, the
 
 | Portion | Skill | Use |
 |---|---|---|
-| Lead system's build rules | The lead skill named in DESIGN.md (`impeccable:impeccable` craft mode, `taste-skill:design-taste-frontend`, `hallmark:hallmark`, `wondelai-design:top-design` or `apple-hig:apple-hig`) | Its implementation rules and its checkers. DESIGN.md values beat its defaults, and never run its direction or theme-dealing steps |
+| Lead system's build rules | The lead skill named in DESIGN.md (`impeccable:impeccable` craft mode, `taste-skill:design-taste-frontend`, `hallmark:hallmark`, `wondelai-design:top-design`, `ai-studio:scrolltide-ai-studio` or `apple-hig:apple-hig`) | Its implementation rules and its checkers. DESIGN.md values beat its defaults, and never run its direction or theme-dealing steps |
 | Tokens | none | Copy the `## Tokens` block exactly into CSS variables, the Tailwind theme, or the platform's colour and font assets. No value outside the tokens |
+| Scroll scenes (web) | `ai-studio:scrolltide-ai-studio` | Only if DESIGN.md has them: the starting build or pattern it names, with a single scroll loop. DESIGN.md supplies the brief, the look and the copy, so skip its brief and house-style steps |
+| Creative gaps | `antialgorithm:antialgorithm` | Only to shape the options you offer when you ask the user about a name, string or visual the design left open. Never to change what the design already sets |
 | Library choice | `emil-skills:pick-ui-library` | Charts, OTP inputs, command menus, drag and drop, virtualisation |
 | Toasts (React) | `emil-skills:ask-sonner` | When the design has toasts |
 | States and edge cases | `impeccable:harden` | Loading, empty, error, overflow, i18n exactly as the design draws them |
@@ -66,13 +69,14 @@ These skills generate or change the design, so you do not use them: `impeccable:
 Run these in order, fixing as you go:
 
 1. **Fidelity:** with the Playwright MCP, screenshot each screen and state at each viewport and compare it with the artifact screenshot side by side. Spacing, type, colour, copy and state must match. A difference you cannot remove is a question for the user, never a silent deviation.
-2. **Worst case:** `emil-skills:break-ui` with the design's worst-case data.
-3. **Motion review:** `emil-skills:review-animations`.
-4. **Guidelines:** `web-design-guidelines:web-design-guidelines` on the UI code (web builds).
-5. **Quality audit:** `impeccable:audit` for accessibility, performance, theming and responsiveness. Run `impeccable:optimize` only if the audit finds performance problems.
-6. **Security:** `security-audit:security-audit` on the change when the code handles auth, forms that send data, user content, payments or secrets.
-7. **Final pass:** `impeccable:polish`.
-8. Run the project's build, lint, type check and tests, and report their actual output.
+2. **Scroll check:** if the design has scroll scenes, run `scripts/scrollshot.mjs` from the `ai-studio:scrolltide-ai-studio` skill with `--reduced`, look at every checkpoint on desktop and phone, and fix what it blocks on. It needs Playwright in the project; ask before adding it.
+3. **Worst case:** `emil-skills:break-ui` with the design's worst-case data.
+4. **Motion review:** `emil-skills:review-animations`.
+5. **Guidelines:** `web-design-guidelines:web-design-guidelines` on the UI code (web builds).
+6. **Quality audit:** `impeccable:audit` for accessibility, performance, theming and responsiveness. Run `impeccable:optimize` only if the audit finds performance problems.
+7. **Security:** `security-audit:security-audit` on the change when the code handles auth, forms that send data, user content, payments or secrets.
+8. **Final pass:** `impeccable:polish`.
+9. Run the project's build, lint, type check and tests, and report their actual output.
 
 ## Step 5: hand over
 

@@ -41,24 +41,27 @@ Draw question content from `impeccable:shape` (its discovery interview) and `won
 - **Material:** real content, data, photos, screenshots, numbers and logos they can supply. Never invent a metric, a quote or a logo. Missing pictures are stand-ins, labelled as such.
 - **Brand and tone:** existing brand, an anchor colour, tone as an extreme ("clean and modern" is not a tone), light, dark or both (derived from where and when it is used).
 - **Constraints:** accessibility target (WCAG AA by default, ask), languages and RTL, density, the frameworks or libraries already chosen.
-- **Lead system:** see Step 3. Ask when more than one fits.
+- **Lead system:** see Step 3. Websites are scroll-driven by default, so ask about the scroll moment, not about the lead. Otherwise ask when more than one fits.
 
 ## Step 3: pick one lead system
 
 The lead system owns the overall look. Use exactly one: these skills are complete systems with rules of their own, and mixing two of them gives a design that follows neither.
 
+**Every website is designed scroll-driven first, unless the user says not to.** Do not ask whether to use scroll: state that it is the default, and ask which moment the scroll performs. An opt-out is the user's own words ("no scroll effects", "keep it static") or an existing DESIGN.md that already sets another lead system; log it in `## Decisions`. Web apps, dashboards, tools and native apps are not websites and keep their own rows. Every scroll scene needs a reduced-motion version and a phone version in the design.
+
 | Platform or kind | Lead skill | Notes |
 |---|---|---|
 | Web app, SaaS, dashboard, admin, tool | `impeccable:impeccable` | Its principles and anti-patterns govern. Context comes from your grilling and DESIGN.md, so skip its `teach` step. |
 | Mobile-first web app, PWA | `impeccable:impeccable` | Plus `impeccable:adapt` mobile-first and `emil-skills:mobile-native`. |
-| Company or product website (business, shop, service, place) | `taste-skill:design-taste-frontend` | Its business-kind table decides the page plan. |
-| Landing page, launch, editorial or personal site | `hallmark:hallmark` | It reads DESIGN.md as a locked system, so write DESIGN.md in a way it can read. |
-| Immersive brand, portfolio, award-style experience | `wondelai-design:top-design` | Only when the user asks for that level of spectacle. |
+| Any website (company, product, shop, landing page, launch, editorial, personal, portfolio) | `ai-studio:scrolltide-ai-studio` | The default for every website. Choose the scroll moment and the starting build or pattern with the user, and record both in DESIGN.md. Use its single-file mode for the artifact. Rule zero replaces its habit of deciding the brief without asking. |
+| Company or product website, user opted out of scroll | `taste-skill:design-taste-frontend` | Its business-kind table decides the page plan. |
+| Landing page, launch, editorial or personal site, user opted out of scroll | `hallmark:hallmark` | It reads DESIGN.md as a locked system, so write DESIGN.md in a way it can read. |
+| Immersive brand, portfolio, award-style experience, user opted out of scroll | `wondelai-design:top-design` | Only when the user asks for that level of spectacle. |
 | Native iOS, iPadOS, macOS, watchOS, tvOS, visionOS | `apple-hig:apple-hig` | Plus `emil-skills:apple-design` for gestures, springs and materials. |
 | Cross-platform mobile (Expo, React Native, Flutter) | `apple-hig:apple-hig` for iOS conventions | Ask whether Android follows its own conventions or shares one design. |
 | Android native, Material | none in this marketplace | Tell the user. Ask whether to follow Material 3 from your own knowledge under `impeccable:impeccable` principles. |
 
-When taste-skill, Hallmark or top-design leads, it owns layout, type, colour and motion, and the portion skills below that cover those yield to it. The foundations (discovery, IA, states, copy, review) still apply.
+When taste-skill, Hallmark, top-design or ai-studio leads, it owns layout, type, colour and motion, and the portion skills below that cover those yield to it. The foundations (discovery, IA, states, copy, review) still apply.
 
 ## Step 4: design, one skill per portion
 
@@ -67,6 +70,7 @@ Each portion has one primary skill. Combining two skills for the same portion is
 | Portion | Skill | What you take from it |
 |---|---|---|
 | Brief and success | `wondelai-design:lean-ux` | Outcomes, hypotheses, the smallest design that tests them |
+| Creative direction, names, slogans | `antialgorithm:antialgorithm` | Before you recommend a look, a name or a headline the user left open: name the default pick, then move off it for a reason taken from this project. Offer the results as options. It never overrides a user's answer, an existing brand or the lead system's rules |
 | Conceptual model, IA, flows | `wondelai-design:design-everyday-things` | Mental models, signifiers, constraints, feedback, the seven stages of action |
 | Navigation and scannability | `dont-make-me-think:dont-make-me-think` | Krug's principles (`references/krug-principles.md`): self-evident pages, clear hierarchy, obvious clickables |
 | Layout, spacing, hierarchy | `refactoring-ui:refactoring-ui` | Constrained spacing, size and shadow scales; hierarchy through weight and colour |

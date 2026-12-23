@@ -1,7 +1,7 @@
 {
   "name": "web-design-agents",
   "description": "Two agents: web-design designs an app for a platform you name and publishes it as a Claude artifact plus DESIGN.md; web-design-code builds that exact design in the framework you pick.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "AlexandruCL",
     "url": "https://github.com/AlexandruCL"
